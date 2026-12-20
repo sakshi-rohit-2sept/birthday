@@ -4,7 +4,7 @@ A local, single-canvas birthday show for Sakshi. Drones form a globe, then a por
 
 ## Run
 
-Live site: [Open the birthday show](https://dev-rohit-007.github.io/project-birthday/).
+Live site: [Open the birthday show](https://sakshi-rohit-02sept.github.io/birthday/).
 
 GitHub Pages publishes the `main` branch from the repository root. To change the live text, edit `content.json` in GitHub and commit it; Pages will publish the update. Upload photos to the matching folders and set their filenames in `content.json`.
 
