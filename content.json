@@ -1,0 +1,230 @@
+{
+  "intro": {
+    "eyebrow": "A little more for you",
+    "title": "After the lights, there is more to discover",
+    "description": "Choose a section to see its story."
+  },
+  "ui": {
+    "sectionsLabel": "Birthday sections",
+    "previous": "Previous",
+    "next": "Next",
+    "photoComing": "Your photo will shine here soon.",
+    "emptyGallery": "Add photo paths in content.json to fill this collection.",
+    "openPicture": "Open full screen picture",
+    "closePicture": "Close picture",
+    "emptySongs": "Add your YouTube links in content.json.",
+    "scratchInstruction": "Move your finger or cursor across the stars to reveal the picture.",
+    "scratchPrompt": "Scratch here",
+    "scratchReset": "Cover it again",
+    "scratchComplete": "My favourite picture, revealed."
+  },
+  "sections": [
+    {
+      "id": "letter",
+      "number": "01",
+      "title": "A letter for you",
+      "teaser": "Few words waiting inside.",
+      "symbol": "✉",
+      "description": "Some words are better kept close.",
+      "openPrompt": "Tap to open your letter",
+      "salutation": "Meri Sakshi,",
+      "paragraphs": [
+        "Wish you happy birthday meri bhalu, Bahut socha kya karu.. Ak do dance video banane ka bhi try kiya, But I'm not good at that, So jo aata h wo try kar raha",
+        "It will always reminds me ki tum kinni important ho mere liye, Drone show dekha uper bahut time liye h wo banene me believe me wo code h picture nhi",
+        "Enjoy your Day 😘"
+      ],
+      "closing": "Always,",
+      "signature": "Tumhara Rohit"
+    },
+    {
+      "id": "scratch",
+      "number": "02",
+      "title": "Scratch to see my favourite Picture",
+      "teaser": "A favourite picture, just for you.",
+      "symbol": "✧",
+      "description": "Scratch away the stars to see the picture.",
+      "image": "sakshi_14.png",
+      "caption": ""
+    },
+    {
+      "id": "calendar",
+      "number": "03",
+      "title": "Our love calendar",
+      "teaser": "A little moment for every day we remember.",
+      "symbol": "▦",
+      "description": "A calendar of days and the moments inside them.",
+      "startDate": "2026-09-02",
+      "todayLabel": "Today",
+      "sinceLabel": "Together since",
+      "daysLabel": "days",
+      "timeLabel": "Your local time",
+      "firstDayLabel": "Our first day",
+      "eventsLabel": "Moments from this day",
+      "noEvents": "No moments added for this day yet.",
+      "monthPhotos": [
+        "sakshi_9.PNG",
+        "sakshi_1.jpg",
+        "sakshi_8.png",
+        "sakshi_2.jpg",
+        "sakshi_3.JPG",
+        "sakshi_5.jpg",
+        "sakshi_6.jpg",
+        "sakshi_7.JPG",
+        "sakshi_10.jpg",
+        "sakshi_11.jpg",
+        "sakshi_12.jpg",
+        "sakshi_13.jpg"
+      ],
+      "weekdays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "days": [
+        {
+          "date": "2026-09-02",
+          "events": [
+            "Add the first memory from this day here.",
+            "Add another event from the same day here."
+          ],
+          "image": "",
+          "imageCaption": "A photo from this day"
+        },
+        {
+          "date": "2026-09-13",
+          "events": [
+            "A little moment from this day."
+          ],
+          "image": "sakshi_9.PNG",
+          "imageCaption": "September 13, together in a moment."
+        },
+        {
+          "date": "2026-12-22",
+          "events": [
+            "My Babu Birthday"
+          ],
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "songs",
+      "number": "04",
+      "title": "Songs that remind me of you",
+      "teaser": "A little soundtrack for us.",
+      "symbol": "♫",
+      "description": "Tap a song to open it on YouTube.",
+      "songs": [
+        {
+          "title": "Hum Tere Pyar Mein Sara Aalam Kho Baithe",
+          "artist": "Akanksha Grover",
+          "youtubeUrl": "https://youtu.be/xdZiUuwZeOI"
+        },
+        {
+          "title": "Dilruba Dilnasheen",
+          "artist": "Rito Riba",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9ej5uunQ1oc"
+        },
+        {
+          "title": "KALYANI",
+          "artist": "Shreya Ghoshal | ARJN",
+          "youtubeUrl": "https://www.youtube.com/watch?v=z5y8Clp_TdE"
+        },
+        {
+          "title": "Ishq",
+          "artist": "Amir Ameer",
+          "youtubeUrl": "https://youtu.be/hHuG7FIKgtc"
+        }
+      ]
+    },
+    {
+      "id": "album",
+      "number": "05",
+      "title": "All time Favorite pictures",
+      "teaser": "The pictures I keep coming back to.",
+      "symbol": "◌",
+      "description": "A little collection of favourite pictures.",
+      "photos": [
+        {
+          "src": "sakshi_1.jpg",
+          "caption": "Favourite picture 01"
+        },
+        {
+          "src": "sakshi_2.jpg",
+          "caption": "Favourite picture 02"
+        },
+        {
+          "src": "sakshi_3.JPG",
+          "caption": "Favourite picture 03"
+        },
+        {
+          "src": "sakshi_5.jpg",
+          "caption": "Favourite picture 04"
+        },
+        {
+          "src": "sakshi_6.jpg",
+          "caption": "Favourite picture 05"
+        },
+        {
+          "src": "sakshi_7.JPG",
+          "caption": "Favourite picture 06"
+        },
+        {
+          "src": "sakshi_8.png",
+          "caption": "Favourite picture 07"
+        },
+        {
+          "src": "sakshi_10.jpg",
+          "caption": "Favourite picture 08"
+        },
+        {
+          "src": "sakshi_11.jpg",
+          "caption": "Favourite picture 09"
+        },
+        {
+          "src": "sakshi_12.jpg",
+          "caption": "Favourite picture 10"
+        },
+        {
+          "src": "sakshi_13.jpg",
+          "caption": "Favourite picture 11"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "number": "06",
+      "title": "Things I love about you",
+      "teaser": "A few things I never want to forget.",
+      "symbol": "♡",
+      "description": "Little notes, waiting for your words.",
+      "notes": [
+        {
+          "title": "The way you smile",
+          "text": "Red suit waali picture dekho, wo explain karega ki me bolna kya chahta hu"
+        },
+        {
+          "title": "The way you care",
+          "text": "Birthday exect 12 baje first wish, I know and I love that"
+        },
+        {
+          "title": "The way you make days brighter",
+          "text": "Morning me vidoe call waale din make my day because lagta h koi h"
+        }
+      ]
+    },
+    {
+      "id": "wish",
+      "number": "07",
+      "title": "My wish for you",
+      "teaser": "One last thought beneath the stars.",
+      "symbol": "★",
+      "message": "I might not be the perfect partner for you, but I know also that I care about you agar uske liye tumhse sunaa ya ladna bhi padhe tho bhi mujhe manjur h this is the way I can love and I will",
+      "signature": "With all my love"
+    }
+  ]
+}
